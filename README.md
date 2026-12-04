@@ -2,59 +2,62 @@
 
 ## 📌 Project Overview
 
-Cardiovascular diseases (CVDs) are among the leading causes of death worldwide. Early identification of potential cardiovascular risks can help support timely medical evaluation and preventive care.
+Cardiovascular diseases are one of the leading causes of death worldwide. Early identification of cardiovascular risk factors can help support timely medical evaluation and preventive care.
 
-This project uses Machine Learning techniques to predict the likelihood of cardiovascular disease based on relevant health parameters. It analyzes patient health data and applies classification algorithms to identify potential cardiovascular disease risk.
+This project focuses on predicting the likelihood of cardiovascular disease using Machine Learning techniques. Developed using Python in Google Colab, the project analyzes patient health parameters and applies classification algorithms to identify potential cardiovascular disease risks.
 
 ## 🎯 Objectives
 
 - Predict the likelihood of cardiovascular disease using machine learning.
-- Analyze important health-related parameters.
+- Analyze important patient health parameters.
 - Perform data preprocessing and exploratory data analysis.
-- Train and evaluate machine learning classification models.
-- Build a data-driven approach to support early risk assessment.
+- Train and evaluate machine learning models.
+- Identify patterns and relationships between health indicators and cardiovascular disease.
 
 ## 🛠️ Technologies Used
 
-- **Programming Language:** Python
-- **Libraries:** NumPy, Pandas
-- **Data Visualization:** Matplotlib, Seaborn
-- **Machine Learning:** Scikit-learn
-- **Development Environment:** Jupyter Notebook / Google Colab
+| Technology | Purpose |
+|---|---|
+| Python | Programming Language |
+| Google Colab | Development Environment |
+| Pandas | Data Manipulation |
+| NumPy | Numerical Computation |
+| Matplotlib | Data Visualization |
+| Seaborn | Statistical Visualization |
+| Scikit-learn | Machine Learning |
 
 ## 📊 Dataset Features
 
-The dataset contains health-related attributes such as:
+The project uses health-related attributes, including:
 
 - Age
 - Gender
 - Height
 - Weight
-- Systolic Blood Pressure
-- Diastolic Blood Pressure
+- Blood Pressure
 - Cholesterol
-- Glucose
-- Smoking
+- Glucose Levels
+- Smoking Habits
 - Alcohol Consumption
 - Physical Activity
 
-**Target Variable:** Cardiovascular Disease (Presence / Absence)
+**Target Variable:** Cardiovascular Disease (Presence / Absence).
 
 ## ⚙️ Project Workflow
 
-1. **Data Collection:** Load the cardiovascular disease dataset.
-2. **Data Preprocessing:** Handle missing values, remove inconsistencies, and prepare the dataset.
-3. **Exploratory Data Analysis:** Analyze health parameters and identify patterns.
-4. **Feature Selection:** Identify relevant features for prediction.
-5. **Model Training:** Train machine learning classification algorithms.
-6. **Model Evaluation:** Evaluate model performance using appropriate metrics.
-7. **Prediction:** Generate predictions based on patient health information.
+1. **Data Collection:** Import the cardiovascular disease dataset.
+2. **Data Preprocessing:** Clean and prepare the dataset for analysis.
+3. **Exploratory Data Analysis:** Identify patterns, trends, and relationships.
+4. **Feature Analysis:** Analyze relevant health parameters.
+5. **Model Training:** Apply machine learning classification techniques.
+6. **Model Evaluation:** Evaluate performance using suitable classification metrics.
+7. **Prediction:** Predict cardiovascular disease risk based on input features.
 
 ## 🤖 Machine Learning Approach
 
-The project follows a supervised machine learning classification approach.
+The project follows a supervised machine learning classification approach to identify the likelihood of cardiovascular disease.
 
-Potential evaluation metrics include:
+Model evaluation can include:
 
 - Accuracy
 - Precision
@@ -62,69 +65,47 @@ Potential evaluation metrics include:
 - F1-Score
 - Confusion Matrix
 
-## 🚀 Installation and Execution
+## 🚀 How to Run the Project
 
-**1. Clone the repository**
+This project was developed using Google Colab.
 
-```bash
-git clone https://github.com/YOUR-USERNAME/cardiovascular-disease-prediction.git
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd cardiovascular-disease-prediction
-```
-
-**3. Install dependencies**
-
-```bash
-pip install numpy pandas matplotlib seaborn scikit-learn jupyter
-```
-
-**4. Run the Jupyter Notebook**
-
-```bash
-jupyter notebook
-```
-
-Open the project notebook and execute the cells.
+1. Clone or download this repository.
+2. Open [Google Colab](https://colab.research.google.com/).
+3. Upload the `.ipynb` notebook.
+4. Upload the required dataset.
+5. Install the required dependencies if necessary.
+6. Execute all notebook cells to run the project.
 
 ## 📁 Project Structure
 
 ```text
 Cardiovascular-Disease-Prediction/
 │
-├── dataset/
-│   └── cardiovascular_data.csv
-│
-├── notebooks/
-│   └── cardiovascular_prediction.ipynb
-│
-├── README.md
-└── requirements.txt
+├── Cardiovascular_Disease_Prediction.ipynb
+├── dataset.csv
+└── README.md
 ```
 
-*Note: Update the folder structure above to match your actual repository.*
+*Note: Adjust the file names and structure according to the actual files uploaded to the repository.*
 
 ## 🔮 Future Enhancements
 
-- Develop an interactive web application for predictions.
+- Develop an interactive web application for disease prediction.
 - Compare multiple machine learning algorithms.
-- Improve model performance through hyperparameter tuning.
-- Implement interactive visualizations.
-- Deploy the trained model using Flask or FastAPI.
+- Improve prediction performance through hyperparameter tuning.
+- Integrate interactive data visualizations.
+- Deploy the model using Flask or FastAPI.
 
 ## ⚠️ Disclaimer
 
-This project is developed for educational and research purposes only. Its predictions are not a substitute for professional medical diagnosis or treatment.
+This project is developed for educational and research purposes only. The predictions generated by this model should not be considered a medical diagnosis or a replacement for professional medical advice.
 
 ## 👨‍💻 Author
 
-**Sumanth Kumar**
+**Likhith Sabbavarapu**
 
-- GitHub: https://github.com/Sumanthkumark05
+- GitHub: [Likhith Sabbavarapu](https://github.com/luni2056)
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star!
+⭐ If you find this project useful, consider giving this repository a star!
